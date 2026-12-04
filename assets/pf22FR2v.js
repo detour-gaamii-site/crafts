@@ -1,0 +1,1 @@
+var e=`/crafts/assets/01_thumbnail-CUL0NM25.mp4`;export{e as t};

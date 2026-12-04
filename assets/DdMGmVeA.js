@@ -1,0 +1,1 @@
+var e=`/crafts/assets/main02-CG9987NT.jpg`;export{e as t};
