@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-method-common-hinge-thumbnail-1a021fdd806.mp4`;export{e as t};

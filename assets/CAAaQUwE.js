@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-elevator-thumbnail-19deb9f5451.jpg`,t=`/crafts/assets/items-block-lego-elevator-thumbnail-19deb9f5451.mp4`;export{e as n,t};

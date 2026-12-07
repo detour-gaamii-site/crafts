@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-method-linearGuide-thumbnail-19dfad49b10.jpg`,t=`/crafts/assets/items-block-lego-method-linearGuide-thumbnail-19dfad49b2a.mp4`;export{e as n,t};

@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-method-ironPattern01-main02-1a0143ece48.jpg`,t=`/crafts/assets/items-beads-iron-method-ironPattern01-main04-1a0143ecf4d.jpg`;export{e as n,t};

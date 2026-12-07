@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-method-connectPattern01-main03-19dbe3b8dc2.jpg`;export{e as t};

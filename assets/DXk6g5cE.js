@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-laq-method-connection01-main01-1a04be8af28.jpg`;export{e as t};

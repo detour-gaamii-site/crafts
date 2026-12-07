@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-laq-method-rotationalMovement-thumbnail-1a04e656506.jpg`,t=`/crafts/assets/items-block-laq-method-rotationalMovement-thumbnail-1a04e65653f.mp4`;export{e as n,t};

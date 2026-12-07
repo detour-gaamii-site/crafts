@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-method-stackedType-main01-1a003704641.jpg`;export{e as t};

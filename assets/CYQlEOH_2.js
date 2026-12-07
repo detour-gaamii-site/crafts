@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-method-surfaceConfiguration-main02-1a00e00f597.jpg`;export{e as t};

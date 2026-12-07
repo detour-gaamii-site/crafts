@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-laq-divineDragon-main01-19df8636f79.jpg`;export{e as t};

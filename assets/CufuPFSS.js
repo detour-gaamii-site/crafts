@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-method-gearSlide-01_thumbnail-19e502da86f.jpg`,t=`/crafts/assets/items-block-lego-method-gearSlide-01_thumbnail-19d8c4cece9.mp4`;export{e as n,t};
