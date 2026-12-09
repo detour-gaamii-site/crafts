@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /404.html
+Disallow: /assets/ref-*.jpg
+Disallow: /assets/layout-item-e-*.jpg
+Disallow: /assets/layout-sceneAtHome-01.sample02-*.jpg
 
 Sitemap: https://detour-gaamii-site.github.io/crafts/sitemap.xml

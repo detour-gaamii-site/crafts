@@ -1,1 +1,0 @@
-var e=`/crafts/assets/refTV-02.pythagoras-19f1b08dc1e.jpg`;export{e as t};

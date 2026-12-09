@@ -1,1 +1,0 @@
-var e=`/crafts/assets/items-block-lego-method-parts01-19eb7579493.jpg`;export{e as t};
