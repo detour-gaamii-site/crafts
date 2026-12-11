@@ -1,1 +1,0 @@
-import"./D2gex077.js";import{f as e}from"./BxgK-Qg5.js";import"./CDhAqXQ0.js";import"./v6cwp8pn.js";import"./CoPTBZXI.js";import{l as t}from"./index-BbT1Lj9L.js";import{t as n}from"./Bh60YKx4.js";import{t as r}from"./I-oUdegB.js";import{t as i}from"./vmfZVwbg.js";function a(){return e(n,{path:t.block.path(),id:r.id,thumbnailImage:i,children:r.title})}export{a as default};
