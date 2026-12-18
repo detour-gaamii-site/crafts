@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-common-01.joint02-19f5a5228fb.jpg`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-method-wireStructure-main01-1a02cb28021.jpg`;export{e as t};

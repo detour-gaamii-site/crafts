@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-cylinderOrnament-main02-1a012ec0d76.jpg`;export{e as t};

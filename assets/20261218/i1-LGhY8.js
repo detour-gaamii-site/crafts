@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-method-ratchetMechanism-thumbnail-19e1d3211fe.jpg`,t=`/crafts/assets/items-block-lego-method-ratchetMechanism-thumbnail-19e1d31d4ab.mp4`;export{e as n,t};

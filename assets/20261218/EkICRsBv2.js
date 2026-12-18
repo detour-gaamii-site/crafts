@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-autoDoorSingleLeaf-thumbnail-1a0a26ce771.jpg`,t=`/crafts/assets/items-block-lego-autoDoorSingleLeaf-thumbnail-1a0a26ce860.mp4`;export{e as n,t};

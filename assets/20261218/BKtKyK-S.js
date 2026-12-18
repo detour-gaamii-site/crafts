@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-lamplight-main01-19dec720ac5.jpg`,t=`/crafts/assets/items-block-lego-lamplight-main03-1a11f32f1bc.jpg`,n=`/crafts/assets/items-block-lego-lamplight-main05-1a0d2206c4b.jpg`;export{t as n,e as r,n as t};

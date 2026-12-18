@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-dogGreeting-main01-1a00315609a.jpg`;export{e as t};

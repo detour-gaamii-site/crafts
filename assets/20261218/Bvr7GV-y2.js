@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-robot1-main01-19f59e9aefa.jpg`;export{e as t};
