@@ -1,0 +1,1 @@
+import{r as e,t}from"./BKCCbvwl.js";import{D as n,h as r,l as i}from"./DHYlEeD-.js";var a=e(t(),1),o=(0,e(n(),1).forwardRef)(function(e,t){let{align:n,fit:o=`cover`,...s}=e;return(0,a.jsx)(i.img,{ref:t,objectFit:o,objectPosition:n,className:r(`chakra-image`,e.className),...s})});o.displayName=`Image`;export{o as t};
