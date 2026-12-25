@@ -1,0 +1,1 @@
+import{r as e,t}from"./DYz6KvL9.js";import{D as n,r}from"./BterHV_W.js";var i=e(t(),1),a=(0,e(n(),1).forwardRef)(function(e,t){return(0,i.jsx)(r,{align:`center`,...e,direction:`column`,ref:t})});a.displayName=`VStack`;export{a as t};

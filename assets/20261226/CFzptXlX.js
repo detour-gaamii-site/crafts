@@ -1,0 +1,1 @@
+import"./DYz6KvL9.js";import"./BterHV_W.js";import{f as e}from"./BGle-RQH.js";import"./CKFlcsTK.js";import{t}from"./Cn77rGql.js";import{l as n,r}from"./index-n1eoqbh4.js";import{t as i}from"./B1hcndF2.js";function a(a){let{openDrawer:o,...s}=a;return e(t,{title:`組み方(線画1)`,thumbnailImage:r,openDrawer:o(n.block.method.laq.key,i),...s})}export{a as default};
