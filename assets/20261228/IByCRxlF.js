@@ -1,0 +1,1 @@
+var e=`/crafts/assets/ref-toy-lego-parts01-19eb7579493.jpg`;export{e as t};

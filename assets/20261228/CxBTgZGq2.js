@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-method-bevelGear-thumbnail-19df5a6c319.jpg`,t=`/crafts/assets/items-block-lego-method-bevelGear-thumbnail-19df5a6c321.mp4`;export{e as n,t};

@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-letterDecoration-main01-1a028b21410.jpg`;export{e as t};

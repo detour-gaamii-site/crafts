@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-method-connectPattern01-main01-19dbe3b8b30.jpg`,t=`/crafts/assets/items-block-lego-method-connectPattern01-main02-19dbe3b8cff.jpg`,n=`/crafts/assets/items-block-lego-method-connectPattern01-main04-19dc761ae8f.jpg`,r=`/crafts/assets/items-block-lego-method-connectPattern01-main05-19dc999f98d.jpg`;export{e as i,n,t as r,r as t};

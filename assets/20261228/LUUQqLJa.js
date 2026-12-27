@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-method-rubberMechanism-thumbnail-19ef2205edb.jpg`,t=`/crafts/assets/items-block-lego-method-rubberMechanism-thumbnail-19ef2205f30.mp4`;export{e as n,t};

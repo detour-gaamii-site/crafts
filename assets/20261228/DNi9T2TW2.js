@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-method-camMechanism-thumbnail-19dcd4a0b27.jpg`,t=`/crafts/assets/items-block-lego-method-camMechanism-thumbnail-19dcd4a0ce1.mp4`;export{e as n,t};

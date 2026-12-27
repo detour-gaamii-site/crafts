@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-staircaseTornado-01_thumbnail-1a09ed31d2f.mp4`;export{e as t};

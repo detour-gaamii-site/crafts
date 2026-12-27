@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-laq-uprightPiano-thumbnail-1a0414cef92.jpg`,t=`/crafts/assets/items-block-laq-uprightPiano-thumbnail-1a0414cf029.mp4`;export{e as n,t};

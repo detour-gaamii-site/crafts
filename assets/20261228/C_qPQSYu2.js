@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-common-01.switch01-19e42a2fb86.jpg`;export{e as t};

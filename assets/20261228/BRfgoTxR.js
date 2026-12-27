@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-singleFlower-main01-1a028cb735e.jpg`;export{e as t};

@@ -1,0 +1,1 @@
+import{r as e,t}from"./CfoJBxfD.js";import{k as n,r}from"./BbsHoOmU.js";var i=e(t(),1),a=(0,e(n(),1).forwardRef)(function(e,t){return(0,i.jsx)(r,{align:`center`,...e,direction:`row`,ref:t})});a.displayName=`HStack`;export{a as t};

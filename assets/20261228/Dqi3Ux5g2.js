@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-piggyBank-main02-1a028a45deb.jpg`,t=`/crafts/assets/items-beads-iron-piggyBank-main03-1a028a45dff.jpg`;export{e as n,t};

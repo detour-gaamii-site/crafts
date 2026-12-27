@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-method-bendFlatSide-main00-1a00b58c43f.jpg`;export{e as t};

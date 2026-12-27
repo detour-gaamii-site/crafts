@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-method-timingMechanism-thumbnail-19dfa68c3ed.jpg`;export{e as t};

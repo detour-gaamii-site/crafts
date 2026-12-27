@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-ballOrnament-main03-1a012ea2968.jpg`,t=`/crafts/assets/items-beads-iron-ballOrnament-main04-1a012ea29a0.jpg`;export{e as n,t};

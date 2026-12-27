@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-method-tinPower-thumbnail-19e1d30124b.jpg`,t=`/crafts/assets/items-block-lego-method-tinPower-thumbnail-19e1d2fe2c8.mp4`;export{e as n,t};

@@ -1,0 +1,1 @@
+var e=`/crafts/assets/layout-icon-beads_large-19f02d1de99.svg`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-beads-iron-bunkBed-main01-1a028fc816d.jpg`;export{e as t};

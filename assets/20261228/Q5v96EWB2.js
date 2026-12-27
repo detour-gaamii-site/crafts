@@ -1,0 +1,1 @@
+var e=`/crafts/assets/items-block-lego-openSesame-thumbnail-19ddcb0404d.jpg`,t=`/crafts/assets/items-block-lego-openSesame-thumbnail-19ddcb04067.mp4`;export{e as n,t};
